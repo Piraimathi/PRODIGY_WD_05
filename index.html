@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml"
+href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2225%22 fill=%22%23263b5c%22/><text x=%2250%22 y=%2268%22 font-size=%2265%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22>A</text></svg>">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmos | Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">Atmos<span>.</span></div>
+            <div class="header-label">YOUR WEATHER SPACE</div>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="search-heading">
+                <p class="eyebrow">WEATHER FORECAST</p>
+                <h1>Discover your <br> <span>sky today.</span></h1>
+                <p class="subtitle">
+                    Find out what's happening outside.
+                </p>
+            </div>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter a city name..."
+                >
+                <button id="searchBtn">Search ↗</button>
+            </div>
+
+            <button id="locationBtn" class="location-btn">
+                ◎ Use my current location
+            </button>
+        </section>
+
+        <!-- Weather Display -->
+        <main id="weatherDisplay" class="weather-display">
+
+            <div class="welcome-message">
+                <div class="welcome-icon">☀️</div>
+                <h2>Your weather starts here.</h2>
+                <p>Search for a city to discover its current weather.</p>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>ATMOS © 2026</p>
+            <p>MADE WITH CURIOSITY ✳</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
